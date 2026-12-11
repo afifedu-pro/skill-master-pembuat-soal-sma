@@ -1,0 +1,8 @@
+name: soal_generator_prakarya_sma
+title: Pembuat Soal Prakarya dan Kewirausahaan (Budi Daya) SMA
+description: "Membuat soal UH, STS, dan SAS Prakarya dan Kewirausahaan Budi Daya SMA Fase E/F (Kelas X–XII) lewat panduan chat 9 langkah (jenis asesmen, kelas, Unit, submateri, jumlah soal, bentuk soal, level, kelengkapan, soal bergambar), lalu menghasilkan dokumen Word berisi kisi-kisi, naskah soal, kunci jawaban, dan rubrik. Rujukan buku: Buku Panduan Guru Budi Daya per kelas (tidak ada Buku Siswa Prakarya). Trigger: user mengetik 'Buatkan soal'."
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false

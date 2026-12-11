@@ -1,0 +1,8 @@
+name: soal_generator_ipa_fase_e_sma
+title: Pembuat Soal IPA SMA Fase E
+description: "Membuat soal UH, STS, dan SAS IPA SMA Fase E (Kelas X terpadu) lewat panduan chat 9 langkah (jenis asesmen, kelas, bab, submateri, jumlah soal, bentuk soal, level, kelengkapan, soal bergambar), lalu menghasilkan dokumen Word berisi kisi-kisi, naskah soal, kunci jawaban, dan rubrik. Trigger: user mengetik 'Buatkan soal'."
+category: Work and knowledge
+include_in_prompt: true
+availability:
+  confidential_vm: true
+  needs_speech: false
